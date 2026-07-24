@@ -1,0 +1,309 @@
+﻿rank,term,pinyin,english_gloss,label,is_antonym_violation,is_seed,cosine_to_seed_centroid,corpus_freq
+1,诚信,chéngxìn,integrity / trustworthiness,keep,False,True,0.8058,18465
+2,诚实守信,chéngshíshǒuxìn,honest and trustworthy,keep,False,True,0.7791,1633
+3,诚信为本,chéngxìnwèiběn,integrity as the foundation,keep,False,False,0.7004,265
+4,诚实,chéngshí,honesty,keep,False,True,0.6992,3015
+5,恪守_诚信,kèshǒu chéngxìn,strictly uphold integrity,keep,False,True,0.6868,83
+6,操守,cāoshǒu,moral integrity / personal conduct,keep,False,True,0.6847,942
+7,职业_操守,zhíyè cāoshǒu,professional integrity,keep,False,False,0.6733,579
+8,商业道德,shāngyèdàodé,business ethics,keep,False,True,0.6697,348
+9,自律,zìlǜ,self-discipline,keep,False,False,0.6649,5329
+10,信誉,xìnyù,reputation / credibility,keep,False,True,0.6473,8903
+11,道德,dàodé,morality / ethics,keep,False,False,0.643,34255
+12,职业道德,zhíyèdàodé,professional ethics,keep,False,True,0.6419,6432
+13,诚实信用,chéngshíxìnyòng,honesty and good faith,keep,False,False,0.6357,141
+14,道德_操守,dàodé cāoshǒu,moral integrity,keep,False,False,0.6325,191
+15,讲信用,jiǎngxìnyòng,keeping one's promises,keep,False,False,0.6258,488
+16,遵守_职业道德,zūnshǒu zhíyèdàodé,observing professional ethics,keep,False,False,0.6169,196
+17,公平_公正,gōngpíng gōngzhèng,fair and just,keep,False,False,0.6156,3639
+18,诚信_守法,chéngxìn shǒufǎ,honesty and law-abidance,keep,False,False,0.6151,400
+19,公正,gōngzhèng,justice / impartiality,keep,False,True,0.6133,27899
+20,守约,shǒuyuē,keep an agreement,keep,False,False,0.6132,109
+21,敬业,jìngyè,dedication to one's work,keep,False,True,0.6112,1878
+22,守信,shǒuxìn,keep one's word / trustworthy,keep,False,True,0.6107,1293
+23,道德_良知,dàodé liángzhī,moral conscience,keep,False,False,0.6038,146
+24,品德,pǐndé,moral character,keep,False,False,0.6033,3692
+25,遵纪守法,zūnjìshǒufǎ,observing discipline and the law,keep,False,False,0.6029,2722
+26,守法,shǒufǎ,law-abiding,keep,False,False,0.5954,3027
+27,诚信为本_操守_为重,chéngxìnwèiběn cāoshǒu wèizhòng,"integrity as foundation, moral conduct paramount",keep,False,False,0.589,58
+28,童叟无欺,tóngsǒuwúqī,cheat neither young nor old,keep,False,False,0.5858,117
+29,公平,gōngpíng,fairness,keep,False,True,0.5857,28941
+30,道德_准则,dàodé zhǔnzé,moral code,keep,False,False,0.5841,597
+31,诚信_守诺,chéngxìn shǒunuò,keep promises in good faith,keep,False,False,0.5825,29
+32,信用,xìnyòng,credit / trustworthiness,keep,False,True,0.5819,18493
+33,医德,yīdé,medical ethics,keep,False,False,0.5811,816
+34,有诺_必践,yǒunuò bìjiàn,always keep one's promises,keep,False,False,0.5789,76
+35,品行,pǐnxíng,moral conduct,keep,False,False,0.5752,1169
+36,无欺,wúqī,without deceit,keep,False,False,0.5735,35
+37,道德_自律,dàodé zìlǜ,moral self-discipline,keep,False,False,0.5719,203
+38,人品,rénpǐn,moral character,keep,False,False,0.5708,1395
+39,勤勉_尽责,qínmiǎn jìnzé,diligent and responsible,keep,False,False,0.5705,173
+40,守法_经营,shǒufǎ jīngyíng,law-abiding business operation,keep,False,False,0.5702,508
+41,诚实_守信,chéngshí shǒuxìn,honest and trustworthy,keep,False,False,0.5675,34
+42,守规,shǒuguī,abide by the rules,keep,False,False,0.5639,82
+43,守信用,shǒuxìnyòng,keep one's credit / trustworthy,keep,False,False,0.563,261
+44,以诚,yǐchéng,with sincerity,keep,False,False,0.5628,197
+45,恪守_职业道德,kèshǒu zhíyèdàodé,strictly observe professional ethics,keep,False,False,0.561,347
+46,诚信_立业,chéngxìn lìyè,build a career on integrity,keep,False,False,0.5594,27
+47,行为规范,xíngwéiguīfàn,behavioral norms,keep,False,False,0.5579,2550
+48,自律意识,zìlǜyìshí,self-discipline awareness,keep,False,False,0.5566,369
+49,一诺千金,yínuòqiānjīn,a promise worth a thousand pieces of gold,keep,False,True,0.554,275
+50,信用原则,xìnyòngyuánzé,principle of good faith,keep,False,False,0.553,14
+51,客观_公正,kèguān gōngzhèng,objective and fair,keep,False,False,0.5528,2280
+52,律己,lǜjǐ,discipline oneself,keep,False,False,0.5494,410
+53,公信力,gōngxìnlì,public credibility,keep,False,False,0.5493,2532
+54,诚实_做人,chéngshí zuòrén,be an honest person,keep,False,False,0.549,38
+55,重诺,zhòngnuò,valuing one's promises,keep,False,False,0.5486,28
+56,行为准则,xíngwéizhǔnzé,code of conduct,keep,False,False,0.5486,2005
+57,准则,zhǔnzé,code of conduct / standard,keep,False,False,0.5481,11026
+58,表里如一,biǎolǐrúyī,consistency of word and deed,keep,False,False,0.5469,233
+59,公道,gōngdào,fairness / justice,keep,False,False,0.5468,2029
+60,公平竞争,gōngpíngjìngzhēng,fair competition,keep,False,False,0.5459,5829
+61,守诺,shǒunuò,keep a promise,keep,False,False,0.5457,33
+62,严谨,yánjǐn,rigorous / meticulous,keep,False,True,0.5455,4630
+63,尽职,jìnzhí,fulfill one's duty / diligence,keep,False,True,0.5444,580
+64,以信,yǐxìn,by trustworthiness,keep,False,False,0.5411,84
+65,公正_公平,gōngzhèng gōngpíng,just and fair,keep,False,False,0.5407,615
+66,遵纪守法_诚实守信,zūnjìshǒufǎ chéngshíshǒuxìn,"observing discipline and law, honest and trustworthy",keep,False,False,0.5404,41
+67,遵规,zūnguī,abiding by the rules,keep,False,False,0.5402,36
+68,诚信_立身,chéngxìn lìshēn,establish oneself through integrity,keep,False,False,0.5356,35
+69,公信,gōngxìn,public trust,keep,False,False,0.5354,435
+70,遵守规则,zūnshǒuguīzé,observing the rules,keep,False,False,0.532,260
+71,守法_诚信,shǒufǎ chéngxìn,law-abiding and honest,keep,False,False,0.5302,229
+72,道德规范,dàodéguīfàn,moral norms,keep,False,False,0.5302,2099
+73,爱业,àiyè,dedication to one's work,keep,False,False,0.5274,19
+74,踏实_做事,tàshí zuòshì,doing work conscientiously,keep,False,False,0.5269,83
+75,守纪,shǒujì,observe discipline,keep,False,False,0.5263,200
+76,言行相符,yánxíngxiāngfú,words consistent with deeds,keep,False,False,0.5253,13
+77,持身,chíshēn,conduct oneself / self-comportment,keep,False,False,0.5239,16
+78,道德修养,dàodéxiūyǎng,moral cultivation,keep,False,False,0.5238,1320
+79,名节,míngjié,reputation and integrity,keep,False,False,0.5229,179
+80,敬业精神,jìngyèjīngshén,professional dedication,keep,False,False,0.5226,1485
+81,自律_诚信,zìlǜ chéngxìn,self-discipline and integrity,keep,False,False,0.5212,43
+82,公道_正派,gōngdào zhèngpài,fair and upright,keep,False,False,0.5208,1243
+83,失信,shīxìn,breach of trust / dishonesty,keep-as-antonym,True,False,0.5191,2609
+84,诚信度,chéngxìndù,degree of trustworthiness,keep,False,False,0.5176,235
+85,言而有信,yánéryǒuxìn,be true to one's word,keep,False,True,0.516,186
+86,高尚_职业道德,gāoshàng zhíyèdàodé,noble professional ethics,keep,False,False,0.5155,87
+87,诚信_自律,chéngxìn zìlǜ,integrity and self-discipline,keep,False,False,0.5154,124
+88,依法行事,yīfǎxíngshì,act according to law,keep,False,False,0.5144,202
+89,良心,liángxīn,conscience,keep,False,False,0.5141,4074
+90,公正无私,gōngzhèngwúsī,fair and selfless,keep,False,False,0.5139,274
+91,重然诺,zhòngránnuò,taking one's promises seriously,keep,False,False,0.5137,17
+92,诚笃,chéngdǔ,sincere and honest,keep,False,False,0.5137,50
+93,堂堂正正_做人,tángtángzhèngzhèng zuòrén,conducting oneself with integrity,keep,False,False,0.5122,176
+94,重合同,chónghétóng,honoring contracts,keep,False,False,0.5115,22
+95,公心,gōngxīn,public-spiritedness,keep,False,False,0.511,385
+96,诚实信用_原则,chéngshíxìnyòng yuánzé,principle of good faith,keep,False,False,0.5107,195
+97,责任意识,zérènyìshí,awareness of responsibility,keep,False,False,0.5102,2875
+98,践诺,jiànnuò,keeping one's promise,keep,False,False,0.5097,271
+99,言行一致_表里如一,yánxíngyīzhì biǎolǐrúyī,"words match deeds, inner and outer consistency",keep,False,False,0.5092,87
+100,敬业_乐业,jìngyè lèyè,dedicated to and content in one's work,keep,False,False,0.509,42
+101,文明执法,wénmíngzhífǎ,civilized law enforcement,keep,False,False,0.5072,477
+102,本分,běnfèn,dutiful / one's proper duty,keep,False,False,0.5069,1038
+103,真诚待人,zhēnchéngdàirén,treat others sincerely,keep,False,False,0.5067,64
+104,遵规_守纪,zūnguī shǒujì,abiding by rules and discipline,keep,False,False,0.5066,126
+105,老老实实_做人,lǎolǎoshíshí zuòrén,live honestly and uprightly,keep,False,False,0.5061,131
+106,认真做事,rènzhēnzuòshì,doing things conscientiously,keep,False,False,0.5044,50
+107,失信_惩戒,shīxìn chéngjiè,punishment for breach of trust,keep-as-antonym,True,False,0.5033,264
+108,责任,zérèn,responsibility / duty,keep,False,False,0.5031,150511
+109,商业_信誉,shāngyè xìnyù,business reputation / credibility,keep,False,False,0.5031,316
+110,恪守_商业道德,kèshǒu shāngyèdàodé,strictly observe business ethics,keep,False,False,0.5025,15
+111,依法办事,yīfǎbànshì,act according to law,keep,False,False,0.5022,4296
+112,不守信用,bùshǒuxìnyòng,failing to keep one's word,keep-as-antonym,True,False,0.5022,197
+113,伦理,lúnlǐ,ethics,keep,False,False,0.502,4200
+114,立身,lìshēn,establish one's moral character,keep,False,False,0.5012,1140
+115,正派_作风,zhèngpài zuòfēng,upright work style,keep,False,False,0.5012,32
+116,企业形象,qǐyèxíngxiàng,corporate image,keep,False,False,0.5009,665
+117,品行端正,pǐnxíngduānzhèng,upright conduct,keep,False,False,0.5002,114
+118,做人_基本准则,zuòrén jīběnzhǔnzé,basic code of personal conduct,keep,False,False,0.5002,26
+119,信守_承诺,xìnshǒu chéngnuò,keep one's promise,keep,False,False,0.4995,358
+120,货真价实_童叟无欺,huòzhēnjiàshí tóngsǒuwúqī,"genuine goods, honest prices, never cheating anyone",keep,False,False,0.4994,31
+121,合规_经营,héguī jīngyíng,compliant business operations,keep,False,False,0.499,160
+122,正直_诚实,zhèngzhí chéngshí,upright and honest,keep,False,False,0.4985,47
+123,失信_惩戒_机制,shīxìn chéngjiè jīzhì,breach-of-trust disciplinary mechanism,keep-as-antonym,True,False,0.4983,93
+124,职业_素养,zhíyè sùyǎng,professional competence,keep,False,False,0.4979,421
+125,讲究_信誉,jiǎngjiū xìnyù,attend to reputation,keep,False,False,0.4973,64
+126,敬业_爱岗,jìngyè àigǎng,dedication and love of one's post,keep,False,False,0.4973,231
+127,公私分明,gōngsīfēnmíng,clear line between public and private,keep,False,False,0.4966,299
+128,恪守,kèshǒu,strictly abide by,keep,False,False,0.4965,4085
+129,守责,shǒuzé,fulfill one's responsibility,keep,False,False,0.4962,24
+130,老实_做人,lǎoshí zuòrén,be an honest person,keep,False,False,0.4959,54
+131,名节_操守,míngjié cāoshǒu,reputation and moral integrity,keep,False,False,0.4959,12
+132,以诚待人,yǐchéngdàirén,treat others sincerely,keep,False,False,0.4955,137
+133,文明诚信,wénmíngchéngxìn,civility and integrity,keep,False,False,0.4955,112
+134,清清白白,qīngqīngbáibái,pure and blameless,keep,False,False,0.4952,200
+135,公开_透明,gōngkāi tòumíng,open and transparent,keep,False,False,0.4951,4619
+136,人格_修养,réngé xiūyǎng,cultivation of character,keep,False,False,0.4934,119
+137,遵法,zūnfǎ,abiding by the law,keep,False,False,0.4931,57
+138,求真_求实,qiúzhēn qiúshí,seek truth and be realistic,keep,False,False,0.4919,84
+139,信任,xìnrèn,trust,keep,False,False,0.4913,38193
+140,爱岗敬业,àigǎngjìngyè,dedication to one's job,keep,False,False,0.4906,1562
+141,不诚实,bùchéngshí,dishonest,keep-as-antonym,True,False,0.4905,227
+142,勤勉,qínmiǎn,diligence,keep,False,False,0.4903,897
+143,讲究_职业道德,jiǎngjiū zhíyèdàodé,uphold professional ethics,keep,False,False,0.4894,55
+144,合法_合规,héfǎ héguī,lawful and compliant,keep,False,False,0.4885,334
+145,慎独_慎微,shèndú shènwēi,self-discipline in private and in small matters,keep,False,False,0.4882,135
+146,真诚,zhēnchéng,sincerity,keep,False,False,0.4879,18000
+147,做人_诚实,zuòrén chéngshí,honesty in personal conduct,keep,False,False,0.4879,17
+148,道德_约束,dàodé yuēshù,moral constraint,keep,False,False,0.4875,260
+149,新闻_职业道德,xīnwén zhíyèdàodé,journalistic professional ethics,keep,False,False,0.4875,283
+150,信用_记录,xìnyòng jìlù,credit record,keep,False,False,0.4874,615
+151,慎独,shèndú,self-discipline when alone,keep,False,False,0.4873,361
+152,诚信教育,chéngxìnjiàoyù,integrity education,keep,False,False,0.487,375
+153,信誉_信誉,xìnyù xìnyù,reputation / credibility,keep,False,False,0.4864,32
+154,诚信_做人,chéngxìn zuòrén,be an honest person,keep,False,False,0.4855,38
+155,人无信_不立,rénwúxìn bùlì,without trustworthiness one cannot stand,keep,False,False,0.4843,93
+156,规范_运作,guīfàn yùnzuò,standardized operation,keep,False,False,0.4841,613
+157,老实人,lǎoshírén,honest person,keep,False,False,0.4841,758
+158,失信_惩罚,shīxìn chéngfá,penalty for dishonesty,keep-as-antonym,True,False,0.4828,84
+159,守信_光荣,shǒuxìn guāngróng,keeping faith is honorable,keep,False,False,0.4827,49
+160,敬业_奉献,jìngyè fèngxiàn,dedication and devotion to work,keep,False,False,0.4823,587
+161,认认真真_做事,rènrènzhēnzhēn zuòshì,doing things with diligent care,keep,False,False,0.4822,26
+162,正派,zhèngpài,upright / decent,keep,False,False,0.482,718
+163,自律_慎独,zìlǜ shèndú,self-discipline even when alone,keep,False,False,0.481,9
+164,讲求_信誉,jiǎngqiú xìnyù,value credibility,keep,False,False,0.4808,36
+165,慎微,shènwēi,be prudent in small matters,keep,False,False,0.4806,121
+166,诚信_待人,chéngxìn dàirén,treat others with integrity,keep,False,False,0.4798,26
+167,真话_实事,zhēnhuà shíshì,truthful words and real facts,keep,False,False,0.4795,37
+168,诚实守信_公平竞争,chéngshíshǒuxìn gōngpíngjìngzhēng,"honesty, trustworthiness and fair competition",keep,False,False,0.4795,20
+169,坑蒙拐骗,kēngméngguǎipiàn,swindling and cheating,keep-as-antonym,True,False,0.4789,315
+170,诚实劳动,chéngshíláodòng,honest labor,keep,False,False,0.4784,367
+171,言行一致,yánxíngyīzhì,words match deeds,keep,False,False,0.4777,861
+172,遵章守纪,zūnzhāngshǒujì,obeying regulations and discipline,keep,False,False,0.4775,210
+173,诚信_无欺,chéngxìn wúqī,honesty without deceit,keep,False,False,0.4768,14
+174,责任感,zérèngǎn,sense of responsibility,keep,False,False,0.4767,13295
+175,正直,zhèngzhí,honest and upright,keep,False,True,0.4763,3606
+176,义利_兼顾,yìlì jiāngù,balancing righteousness and profit,keep,False,False,0.4757,81
+177,取信于人,qǔxìnyúrén,winning others' trust,keep,False,False,0.4749,105
+178,勤业_精业,qínyè jīngyè,diligent and skilled at one's work,keep,False,False,0.474,20
+179,处事_公道,chǔshì gōngdào,handling affairs fairly,keep,False,False,0.4739,52
+180,公正_处事,gōngzhèng chǔshì,handle matters impartially,keep,False,False,0.4733,21
+181,诚信_缺失,chéngxìn quēshī,lack of integrity,keep-as-antonym,True,False,0.4733,434
+182,公允,gōngyǔn,fairness / impartiality,keep,False,False,0.4725,587
+183,履约_践诺,lǚyuē jiànnuò,honor agreements and promises,keep,False,False,0.4722,32
+184,忠于职守,zhōngyúzhíshǒu,faithful to one's duty,keep,False,False,0.4715,1282
+185,执业_纪律,zhíyè jìlǜ,professional practice discipline,keep,False,False,0.4712,47
+186,言必信_行必果,yánbìxìn xíngbìguǒ,"keep your word, follow through on deeds",keep,False,False,0.4712,458
+187,审慎,shěnshèn,prudence / due care,keep,False,False,0.4711,2442
+188,公开_公正,gōngkāi gōngzhèng,open and just,keep,False,False,0.471,1104
+189,勤奋_敬业,qínfèn jìngyè,hardworking and dedicated,keep,False,False,0.4706,195
+190,法官_职业道德,fǎguān zhíyèdàodé,judicial professional ethics,keep,False,False,0.4706,75
+191,严谨_治学,yánjǐn zhìxué,rigorous scholarship,keep,False,False,0.4693,448
+192,公平正义,gōngpíngzhèngyì,fairness and justice,keep,False,False,0.4683,4188
+193,遵守_道德规范,zūnshǒu dàodéguīfàn,observing moral norms,keep,False,False,0.4682,58
+194,求实,qiúshí,seeking truth / realism,keep,False,False,0.4672,1474
+195,守信用_信誉,shǒuxìnyòng xìnyù,trustworthiness and reputation,keep,False,False,0.4665,26
+196,道德_缺失,dàodé quēshī,lack of morality / moral failing,keep-as-antonym,True,False,0.4657,89
+197,老老实实_做事,lǎolǎoshíshí zuòshì,work honestly and conscientiously,keep,False,False,0.4653,26
+198,惩恶扬善,chéngèyángshàn,punish evil and promote good,keep,False,False,0.4649,268
+199,严谨_求实,yánjǐn qiúshí,rigorous and pragmatic,keep,False,False,0.4642,257
+200,敬业_诚信,jìngyè chéngxìn,work dedication and integrity,keep,False,False,0.4639,29
+201,重合同_守信用,chónghétóng shǒuxìnyòng,honoring contracts and keeping faith,keep,False,False,0.4625,97
+202,道义,dàoyì,morality and justice,keep,False,False,0.462,2947
+203,信誉第一,xìnyùdìyī,reputation first,keep,False,False,0.4616,72
+204,说老实话_老实事_老实人,shuōlǎoshíhuà lǎoshíshì lǎoshírén,"speak honestly, act honestly, be honest",keep,False,False,0.4615,120
+205,明礼_诚信,mínglǐ chéngxìn,propriety and integrity,keep,False,False,0.4615,61
+206,伦理_规范,lúnlǐ guīfàn,ethical norms,keep,False,False,0.4606,141
+207,清清白白_做人,qīngqīngbáibái zuòrén,live as a blameless person,keep,False,False,0.4603,111
+208,善小而_勿以恶小而为之,shànxiǎoér wùyǐèxiǎoérwèizhī,do good however small and do no evil however small,keep,False,False,0.4596,68
+209,爱岗敬业_诚实守信,àigǎngjìngyè chéngshíshǒuxìn,"dedicated to work, honest and trustworthy",keep,False,False,0.4594,31
+210,诚信_守约,chéngxìn shǒuyuē,honor agreements in good faith,keep,False,False,0.4593,40
+211,忠诚老实,zhōngchénglǎoshí,loyal and honest,keep,False,False,0.4593,398
+212,踏踏实实_做事,tàtàshíshí zuòshì,doing work down-to-earth and diligently,keep,False,False,0.4588,74
+213,新闻_真实性,xīnwén zhēnshíxìng,truthfulness of news reporting,keep,False,False,0.4587,207
+214,信守,xìnshǒu,keep faith / abide by,keep,False,False,0.4585,1490
+215,商誉,shāngyù,goodwill / business reputation,keep,False,False,0.4583,171
+216,人格_操守,réngé cāoshǒu,character and moral integrity,keep,False,False,0.4582,40
+217,务实,wùshí,pragmatic / down-to-earth,keep,False,False,0.4575,9907
+218,君子_之风,jūnzǐ zhīfēng,the conduct of a gentleman,keep,False,False,0.4573,63
+219,谨言慎行,jǐnyánshènxíng,guarded in speech and conduct,keep,False,False,0.4571,189
+220,文明_经商,wénmíng jīngshāng,civilized commerce,keep,False,False,0.457,316
+221,言行,yánxíng,words and deeds,keep,False,False,0.4566,6871
+222,无欲则刚,wúyùzégāng,freedom from desire brings strength,keep,False,False,0.4565,81
+223,职业道德_修养,zhíyèdàodé xiūyǎng,cultivation of professional ethics,keep,False,False,0.4565,66
+224,遵章_守法,zūnzhāng shǒufǎ,obeying regulations and the law,keep,False,False,0.4563,66
+225,正派_做人,zhèngpài zuòrén,be an upright person,keep,False,False,0.4563,36
+226,磊落,lěiluò,open and upright,keep,False,False,0.4559,210
+227,守信_践诺,shǒuxìn jiànnuò,keep one's word and honor promises,keep,False,False,0.4555,60
+228,求真务实,qiúzhēnwùshí,seek truth and be pragmatic,keep,False,False,0.4554,3861
+229,守法_合规,shǒufǎ héguī,law-abiding and compliant,keep,False,False,0.4554,31
+230,节操,jiécāo,moral integrity,keep,False,False,0.4551,246
+231,信赖,xìnlài,trust / reliance,keep,False,False,0.4549,5714
+232,严谨_作风,yánjǐn zuòfēng,rigorous work style,keep,False,False,0.4547,153
+233,恪守_信用,kèshǒu xìnyòng,strictly keep one's word,keep,False,False,0.4543,50
+234,守法_守信,shǒufǎ shǒuxìn,law-abiding and trustworthy,keep,False,False,0.4537,24
+235,恪尽职守,kèjìnzhíshǒu,scrupulously fulfill one's duties,keep,False,False,0.4536,1308
+236,坦荡_做人,tǎndàng zuòrén,living with an open and honest heart,keep,False,False,0.4534,11
+237,检察_职业道德,jiǎnchá zhíyèdàodé,prosecutorial professional ethics,keep,False,False,0.4534,37
+238,自觉_守法,zìjué shǒufǎ,conscientious law-abidance,keep,False,False,0.4532,190
+239,道德_情操,dàodé qíngcāo,moral sentiment,keep,False,False,0.4529,856
+240,处事_公正,chǔshì gōngzhèng,handling affairs impartially,keep,False,False,0.4528,38
+241,责任心,zérènxīn,sense of responsibility,keep,False,False,0.4523,6031
+242,见利思义,jiànlìsīyì,weigh righteousness when seeing profit,keep,False,False,0.4518,69
+243,诚实守信_遵纪守法,chéngshíshǒuxìn zūnjìshǒufǎ,"honest, trustworthy and law-abiding",keep,False,False,0.4517,33
+244,老实人_说老实话_老实事,lǎoshírén shuōlǎoshíhuà lǎoshíshì,"honest person, honest words, honest deeds",keep,False,False,0.4515,172
+245,从严_律己,cóngyán lǜjǐ,strict self-discipline,keep,False,False,0.4503,30
+246,尽责,jìnzé,fulfill one's responsibility,keep,False,False,0.45,1555
+247,为公,wèigōng,for the public good,keep,False,False,0.4493,479
+248,必行_行必果,bìxíng xíngbìguǒ,act decisively and follow through,keep,False,False,0.4489,88
+249,不端,bùduān,misconduct / improper behavior,keep-as-antonym,True,False,0.4489,242
+250,守法_自律,shǒufǎ zìlǜ,law-abiding and self-disciplined,keep,False,False,0.4487,33
+251,躬行,gōngxíng,practicing in person,keep,False,False,0.4485,191
+252,责任_义务,zérèn yìwù,duties and obligations,keep,False,False,0.4479,2372
+253,自省_自律,zìxǐng zìlǜ,self-reflection and self-discipline,keep,False,False,0.4472,42
+254,品行不端,pǐnxíngbùduān,improper conduct / misconduct,keep-as-antonym,True,False,0.447,82
+255,遵守_商业道德,zūnshǒu shāngyèdàodé,observing business ethics,keep,False,False,0.4462,28
+256,秉公办事,bǐnggōngbànshì,handle matters impartially,keep,False,False,0.446,488
+257,信义,xìnyì,good faith and honor,keep,False,False,0.4453,943
+258,真诚_坦荡,zhēnchéng tǎndàng,sincere and open-hearted,keep,False,False,0.4453,28
+259,正直无私,zhèngzhíwúsī,upright and selfless,keep,False,False,0.4451,77
+260,公义,gōngyì,public justice / righteousness,keep,False,False,0.4441,310
+261,追求_卓越,zhuīqiú zhuóyuè,pursuit of excellence,keep,False,False,0.4435,1171
+262,重义轻利,zhòngyìqīnglì,valuing righteousness over profit,keep,False,False,0.4431,108
+263,追求_完美,zhuīqiú wánměi,pursuit of perfection,keep,False,False,0.443,253
+264,按章_办事,ànzhāng bànshì,act by the rules,keep,False,False,0.4428,195
+265,做人_本分,zuòrén běnfèn,proper duty as a person,keep,False,False,0.4425,23
+266,坦诚_待人,tǎnchéng dàirén,treating others with candor,keep,False,False,0.4423,14
+267,做人_底线,zuòrén dǐxiàn,moral bottom line of conduct,keep,False,False,0.4419,35
+268,立身行事,lìshēnxíngshì,comport oneself in one's conduct,keep,False,False,0.4416,48
+269,止于至善,zhǐyúzhìshàn,strive for the highest good,keep,False,False,0.4413,85
+270,刚正不阿,gāngzhèngbùē,upright and unyielding,keep,False,False,0.4408,391
+271,心胸_坦荡,xīnxiōng tǎndàng,open and upright of mind,keep,False,False,0.44,51
+272,无德,wúdé,lacking virtue / immoral,keep-as-antonym,True,False,0.44,164
+273,正己,zhèngjǐ,rectify oneself,keep,False,False,0.4397,162
+274,君子之交,jūnzǐzhījiāo,friendship between gentlemen,keep,False,False,0.4391,50
+275,不诚,bùchéng,insincerity / dishonesty,keep-as-antonym,True,False,0.4389,68
+276,重德,zhòngdé,valuing virtue,keep,False,False,0.4388,94
+277,表里如一_言行一致,biǎolǐrúyī yánxíngyīzhì,"inner and outer consistency, words match deeds",keep,False,False,0.4387,24
+278,身正,shēnzhèng,upright in conduct,keep,False,False,0.4386,82
+279,做人_处世,zuòrén chǔshì,personal conduct and dealing with the world,keep,False,False,0.4385,27
+280,见钱眼开,jiànqiányǎnkāi,greedy at the sight of money,keep-as-antonym,True,False,0.4382,139
+281,铁面无私,tiěmiànwúsī,impartial and incorruptible,keep,False,False,0.4375,684
+282,取信于民,qǔxìnyúmín,winning the people's trust,keep,False,False,0.4374,1214
+283,厚德,hòudé,great virtue / moral integrity,keep,False,False,0.4374,334
+284,待人_处世,dàirén chǔshì,dealing with people and the world,keep,False,False,0.4367,25
+285,诚恳待人,chéngkěndàirén,treat others sincerely,keep,False,False,0.4363,50
+286,大公无私,dàgōngwúsī,selfless / utterly impartial,keep,False,False,0.4361,2235
+287,优良_品德,yōuliáng pǐndé,fine moral character,keep,False,False,0.4357,396
+288,守职,shǒuzhí,fulfill one's duties,keep,False,False,0.4353,26
+289,待人以诚,dàirényǐchéng,treat others with sincerity,keep,False,False,0.4353,57
+290,高尚_人品,gāoshàng rénpǐn,noble personal character,keep,False,False,0.4351,68
+291,一身正气,yīshēnzhèngqì,full of integrity and uprightness,keep,False,False,0.4351,791
+292,自尊_自重,zìzūn zìzhòng,self-respect and self-regard,keep,False,False,0.4343,103
+293,妄取,wàngqǔ,illicit taking / unjust gain,keep-as-antonym,True,False,0.4338,16
+294,以诚_立身,yǐchéng lìshēn,establish oneself through sincerity,keep,False,False,0.4338,18
+295,以信_取人,yǐxìn qǔrén,judge people by trustworthiness,keep,False,False,0.4338,11
+296,高尚_品行,gāoshàng pǐnxíng,noble conduct,keep,False,False,0.4333,42
+297,推己及人,tuījǐjírén,put oneself in others' place,keep,False,False,0.4332,201
+298,自律_自省,zìlǜ zìxǐng,self-discipline and self-reflection,keep,False,False,0.4328,27
+299,人而无信_不知其可,rénérwúxìn bùzhīqíkě,a person without trustworthiness is good for nothing,keep,False,False,0.4324,60
+300,欠债还钱,qiànzhàihuánqián,repay one's debts,keep,False,False,0.4311,41
+301,必守,bìshǒu,must be upheld,keep,False,False,0.4311,26
+302,实事求是,shíshìqiúshì,seek truth from facts,keep,False,True,0.4306,23144
+303,取之有道,qǔzhīyǒudào,acquiring wealth by honest means,keep,False,False,0.4304,59
+304,自励,zìlì,self-encouragement,keep,False,False,0.4303,315
+305,严己,yánjǐ,strict with oneself,keep,False,False,0.4295,23
+306,心存_敬畏,xīncún jìngwèi,hold reverence in one's heart,keep,False,False,0.4285,174
+307,清白_做人,qīngbái zuòrén,"live an honest, blameless life",keep,False,False,0.4259,74
+308,用心_做事,yòngxīn zuòshì,work conscientiously,keep,False,False,0.4255,61

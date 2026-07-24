@@ -1,0 +1,28 @@
+Copyright (c) 2026 Jianing (Gareth) Jiang. All rights reserved.
+
+This repository accompanies the paper "Childhood Integrity Exposure and Audit
+Quality: Evidence from China" and is provided for replication and peer review.
+
+1. Code.
+   All source code in this repository is (c) 2026 Jianing (Gareth) Jiang.
+   You may use, run, and modify it for academic replication, verification, and
+   review, provided the author and the paper are credited. Redistribution or any
+   use beyond academic replication and peer review requires the author's written
+   permission.
+
+2. Derived and intermediate data.
+   The intermediate and derived datasets produced by this code -- including the
+   tokenized corpus statistics, the integrity/governance dictionaries, the annual
+   integrity series, the per-article scores, the radio-signal panel, and the
+   treatment panel -- are (c) 2026 Jianing (Gareth) Jiang and are provided for
+   academic replication and review with attribution.
+
+3. Raw inputs.
+   Raw source data (the People's Daily corpus, SRTM elevation, the Amap/Gaode
+   village grid, administrative boundaries, and any other third-party sources)
+   are NOT the author's copyright. Their sources are cited in the paper and they
+   remain governed by their original providers' terms. They are not redistributed
+   in this repository (see DATA_PROVENANCE.md for provenance and acquisition).
+
+For any use beyond academic replication and peer review, please contact the
+author.

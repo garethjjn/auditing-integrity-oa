@@ -1,0 +1,7 @@
+﻿stage,n_articles,n_dropped,note,pct_of_raw
+Raw People's Daily corpus (1946-2022),1924184,0,raw articles parsed from the RMRB archive,100.0
+Year filter [1946-2022],1924184,0,no articles outside the year range,100.0
+Length filter (>= 50 characters),1889257,34927,drop very short / non-substantive items,98.18
+SHA-1 exact-duplicate removal,1871468,17789,drop byte-identical reprints,97.26
+"MinHash near-duplicate removal (Jaccard >= 0.9, 128 perms)",1870096,1372,drop near-identical reprints,97.19
+Final analysis corpus,1870096,0,"40,457,396 sentences; 433,378,358 tokens",97.19
