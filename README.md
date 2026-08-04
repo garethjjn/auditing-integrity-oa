@@ -166,8 +166,8 @@ land), not as a census weight applied in code.
 
 ## B2 — antenna heights
 
-*(Updated 2026-07-24. The 2026-06-17 version of this note described the then-current
-60 m transmitter default; the canonical pipeline has since moved to 75 m — see below.)*
+*(Updated 2026-08-04. The 2026-06-17 version of this note described the then-current
+60 m transmitter default; the canonical pipeline and formal manuscript now use 75 m — see below.)*
 
 The canonical propagation model uses a **75 m transmitter antenna height** (both
 the prefectural and provincial tiers, which since the 2026-07-23 all-ITM decision
@@ -191,22 +191,20 @@ the integrity coefficient stays within 3% of the −0.094 baseline (range −0.0
 to −0.096, t between −4.23 and −4.39, all p < 0.01, N = 46,036), with the
 pipeline-rebuilt 75 m/10 m baseline reproducing the published coefficient
 exactly as an internal fidelity gate.
-→ *Pending manuscript sync (not yet applied):* the OA propagation prose and the
-robustness-table notes still label the baseline as 60 m/10 m with TX 30/100 m and
-RX 2/5 m perturbations, although the reported estimates are already from the
-75 m rebuild; those labels should be updated to 75 m/10 m and TX 37.5/150 m,
-RX 1/5 m.
+The formal manuscript, OA propagation prose, and robustness-table labels were
+synchronized on 2026-08-04 to the 75 m/10 m baseline and the TX 37.5/150 m and
+RX 1/5 m perturbations. The public `Online_Appendix.pdf` was regenerated from
+that synchronized source.
 
 ---
 
 ## Reproducibility
 
-The v3 dictionary-construction code that produced these artifacts is being
-promoted from `scripts/04_temp/python/` into the canonical
-`scripts/01_build/python/integrity/` pipeline so the replication package runs
+The v3 dictionary-construction code that produced these artifacts is maintained
+in the canonical `scripts/01_build/python/integrity/` pipeline, which runs
 end-to-end to the v3 dictionary. The GPT-4o-mini system prompt is reproduced
-verbatim in OA Appendix C.4 (and the original Chinese prompt in the replication
-package).
+verbatim in Online Appendix A.4 (and the original Chinese prompt in the
+replication package).
 
 *Pinyin generated with `pypinyin` (tone-marked). English glosses generated and
 verified by a bilingual review pass; underscores denote gensim phraser compounds.*
