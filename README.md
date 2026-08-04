@@ -76,6 +76,18 @@ Representative rejections: 责任/负责 (legal-political / administrative polys
 透明/公开 (drift to "publicly exposed"), 道德/伦理 (too broad), bare 恪守 (a verb,
 replaced by 恪守_诚信), 勤勉尽责/恪守职责 (out-of-vocabulary).
 
+**How Step 3 was adjudicated.** Step 3 combined three distinct elements: (1) the
+professional, institutional, and cultural source framework summarized in the OA
+table titled *Integrity Seed Dictionary: Terms and Source Attribution*; (2) the
+candidate-level Word2Vec diagnostics in `D3`; and (3) researcher judgment with
+LLM assistance. The LLM served as an auxiliary reviewer to flag semantic drift
+and challenge borderline inclusions. Unlike Step 4, Step 3 did not use an
+API-based term-by-term classifier or generate a separate binding LLM label; the
+researcher made the final retention decisions. The OA table and `D3` therefore
+serve complementary purposes: the former documents source attribution and
+construct validity for the 19 approved seeds, while the latter records the full
+candidate-level decision trail.
+
 **Seeds vs. dictionary (by design).** Seeds and the final dictionary are different
 objects: seeds are high-precision *anchors*; the 308-term dictionary is the
 GPT-screened Word2Vec *expansion* around those anchors, and is intentionally
